@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VSJ Vegetable Shop</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f5fff5;
+}
+
+header{
+    background:#2e7d32;
+    color:white;
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+}
+
+.logo img{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    margin-right:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+.hero{
+    background:#4caf50;
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+.hero button{
+    background:#ff9800;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    font-size:18px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.products{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    padding:40px;
+}
+
+.card{
+    width:250px;
+    background:white;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+    text-align:center;
+    padding:15px;
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.card h3{
+    margin:10px 0;
+}
+
+.price{
+    color:green;
+    font-size:22px;
+    font-weight:bold;
+}
+
+button{
+    background:#2e7d32;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    margin-top:10px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1b5e20;
+}
+
+footer{
+    background:#2e7d32;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<nav>
+<a href="#">Home</a>
+<a href="#">Products</a>
+<a href="#">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+<img src="https://i.ibb.co/QFV4CRH8/vsj-shop.jpg" alt="VSJ Logo" width="250">
+
+<h1>Welcome to VSJ Vegetable Shop</h1>
+<br>
+
+<p>Fresh, Healthy and Organic Vegetables</p>
+
+<br>
+
+<button onclick="showOffer()">Today's Offer</button>
+
+</section>
+
+<section class="products">
+
+    <div class="card">
+        <img src="https://as2.ftcdn.net/v2/jpg/03/07/09/11/1000_F_307091157_hia7EvrowoUJJTXXdiyH8qnxxxuUHbco.jpg" alt="Tomato">
+        <h3>Tomato</h3>
+        <p>₹40 / Kg</p>
+        <a href="https://wa.me/919042541444?text=I%20want%20to%20buy%20Tomato"
+           class="buy-btn"
+           target="_blank">
+            Buy Now
+        </a>
+    </div>
+
+    <div class="card">
+        <img src="https://as1.ftcdn.net/v2/jpg/02/53/10/70/1000_F_253107053_qq5Q41Bd2V99ESZHkpODi41Sj7MqSQw9.jpg" alt="Carrot">
+        <h3>Carrot</h3>
+        <p>₹60 / Kg</p>
+        <a href="https://wa.me/919042541444?text=I%20want%20to%20buy%20Carrot"
+           class="buy-btn"
+           target="_blank">
+            Buy Now
+        </a>
+    </div>
+
+    <div class="card">
+        <img src="https://as1.ftcdn.net/v2/jpg/06/49/33/68/1000_F_649336817_QnPU1W3IdNkXGuEkQPJEiuTbjk7htbPW.jpg" alt="Potato">
+        <h3>Potato</h3>
+        <p>₹35 / Kg</p>
+        <a href="https://wa.me/919042541444?text=I%20want%20to%20buy%20Potato"
+           class="buy-btn"
+           target="_blank">
+            Buy Now
+        </a>
+    </div>
+
+    <div class="card">
+        <img src="https://as2.ftcdn.net/v2/jpg/06/45/35/49/1000_F_645354917_ftkycRacwPiCxPfq9suQdK5yIVC3Ss8B.jpg" alt="Onion">
+        <h3>Onion</h3>
+        <p>₹45 / Kg</p>
+        <a href="https://wa.me/919042541444?text=I%20want%20to%20buy%20Onion"
+           class="buy-btn"
+           target="_blank">
+            Buy Now
+        </a>
+    </div>
+    <div class="card">
+        <img src="https://as2.ftcdn.net/v2/jpg/00/89/24/67/1000_F_89246716_XCTl37ZkTZAdft4pyjFQJUjCjEslaYsx.jpg" alt="cucumber">
+        <h3>cucumber</h3>
+        <p>₹50 / Kg</p>
+        <a href="https://wa.me/919042541444?text=I%20want%20to%20buy%20Cucumber"
+           class="buy-btn"
+           target="_blank">
+            Buy Now
+        </a>
+    </div>
+    <div class="card">
+        <img src="https://as2.ftcdn.net/v2/jpg/03/46/13/63/1000_F_346136352_CkbuZdNg46H83hUz6isTIaKvsvc5vqky.jpg" alt="Brinjal">
+        <h3>Brinjal</h3>
+        <p>₹60 / Kg</p>
+        <a href="https://wa.me/919042541444?text=I%20want%20to%20buy%20Brinjal"
+           class="buy-btn"
+           target="_blank">
+            Buy Now
+        </a>
+    </div>
+    <div class="card">
+        <img src="https://as1.ftcdn.net/v2/jpg/01/40/18/68/1000_F_140186844_NJlRTaznWxy4OHLZOZsjp0yAYnMrkV7x.jpg" alt="Beetroot">
+        <h3>Beetroot</h3>
+        <p>₹60 / Kg</p>
+        <a href="https://wa.me/919042541444?text=I%20want%20to%20buy%20Beetroot"
+           class="buy-btn"
+           target="_blank">
+            Buy Now
+        </a>
+    </div>
+
+</section>
+
+<footer>
+
+<h3>VSJ Vegetable Shop</h3>
+
+<p>Dindigul, Tamil Nadu</p>
+
+<p>Owner : William raj</p>
+
+<p>Phone : +91 9042541444</p>
+
+</footer>
+
+<script>
+
+function buyProduct(product){
+
+alert("Thank you!\n\nYou selected : " + product);
+
+}
+
+function showOffer(){
+
+    alert("Today's Offer\n\nBuy 2 Kg Tomato and Get 500g Onion FREE!");
+
+}
+
+</script>
+
+</body>
+</html>
